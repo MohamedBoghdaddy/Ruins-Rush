@@ -1,0 +1,75 @@
+﻿================================================================================
+TempleRun3D - BUILD INSTRUCTIONS
+================================================================================
+
+PROJECT STATUS: Phase 2 (Core Implementation - Skeleton Complete)
+
+All three repositories (not-another-temple-run, 42run, splineRacer) have been 
+merged into a single, unified C++ game engine project.
+
+================================================================================
+CURRENT STATE
+================================================================================
+
+COMPLETED:
+  - Repository audit and merge analysis (3 repos merged into 1)
+  - Project scaffolding (37 headers, 36 implementations)
+  - CMake build system with FetchContent dependencies
+  - Core framework (Application, Game, Time, InputManager)
+  - GLSL shaders (model, text, animation-ready)
+  - Documentation (README, merge maps)
+
+PENDING IMPLEMENTATION:
+  - Full game logic (currently stubs only)
+  - Asset integration (models, textures, audio)
+  - Gameplay tuning & testing
+
+================================================================================
+PREREQUISITES
+================================================================================
+
+Windows (Visual Studio 2019+):
+  1. Install "Desktop development with C++" workload
+  2. Install CMake: pip install cmake
+  
+Linux/macOS:
+  sudo apt-get install build-essential cmake  (Linux)
+  brew install cmake                           (macOS)
+
+================================================================================
+BUILD STEPS (After Installing C++ Workload)
+================================================================================
+
+cd "C:\Users\Moham\Documents\Uni\graphics\temple run\TempleRun3D"
+mkdir build && cd build
+
+# Windows (adjust version for your Visual Studio):
+cmake .. -G "Visual Studio 16 2019" -A x64
+cmake --build . --config Release
+
+# Linux/macOS:
+cmake ..
+make -j 4
+
+Expected: bin/TempleRun3D.exe (Windows) or bin/TempleRun3D (Linux/Mac)
+
+================================================================================
+RUN
+================================================================================
+
+cd bin
+./TempleRun3D.exe  (Windows)
+./TempleRun3D      (Linux/Mac)
+
+Expected: Window opens, black screen (no game logic yet), ESC to close
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Install Visual Studio C++ workload
+2. Run: cmake .. && cmake --build . --config Release
+3. If build succeeds: Implement game systems (see docs/)
+4. If build fails: Check console output, fix compile errors
+
+See docs/ for detailed integration plans and architecture.

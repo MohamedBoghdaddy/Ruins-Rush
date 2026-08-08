@@ -11,6 +11,24 @@ CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
 
+# Build output (CMake + Visual Studio generated project, incl. FetchContent deps)
+TempleRun3D/build/
+build/
+
+# IDE / editor caches
+.vs/
+.vscode/
+
+# Third-party reference repos cloned locally for research (each has its own
+# git history — not meant to live inside this repo)
+references/
+
+# Ad-hoc debug/test screenshots dropped in the project root during development
+TempleRun3D/*.png
+
+# Large local recordings, not part of the shipped project
+*.mp4
+
 # CLion
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
 #  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
